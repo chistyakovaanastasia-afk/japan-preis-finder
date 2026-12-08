@@ -521,6 +521,23 @@ const SEED = [
     img: "https://benri.ru/storage/uploads/" +
          "01a06ad7-e589-731f-99c9-66cdc1fcd2c7.webp",
   },
+  {
+    id: "seed-cow-brand-deodorant-soap",
+    name: "COW BRAND Yakuyō Sukkiri Deodorant Soap",
+    what: "Seife · Körper · Geruch (Schweiß & Alterungsgeruch)",
+    who: "Ich",
+    note: "125 g Stückseife, medizinisch (医薬部外品) von Kyūshindo " +
+          "(Cow Brand) · Kakishibu-Extrakt (Persimmon-Tannin) + Tee-Extrakt, " +
+          "dazu Kalmuswurzel und Nelke · bindet Fett und hartnäckigen " +
+          "Geruch, puderartiger Nacheffekt für trockenes Hautgefühl · " +
+          "gedacht für hinter den Ohren, Nacken, Achseln, Füße · " +
+          "Japan 371–495 ¥ · Melonpanda $5,27 ≈ 845 ¥, also rund das " +
+          "Doppelte",
+    img: "https://imgproxy.melonpanda.com/" +
+         "w2MI0Lf_x8nIAYoevI4RIjBSJ19k5Q4fKyV_DmT_ntc/rs:fit:422:448/" +
+         "ar:0/sm:1/scp:1/cb:1/aHR0cHM6Ly9tZWxvbnBhbmRhLmNvbS91cGxvYWRzL2lt" +
+         "YWdlcy82MDE5YTA4ZmRiMWJkZjJkNGM5ZTBjNzMxMmJkZjkwMC5qcGc",
+  },
 ];
 
 const els = {
