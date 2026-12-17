@@ -538,6 +538,26 @@ const SEED = [
          "ar:0/sm:1/scp:1/cb:1/aHR0cHM6Ly9tZWxvbnBhbmRhLmNvbS91cGxvYWRzL2lt" +
          "YWdlcy82MDE5YTA4ZmRiMWJkZjJkNGM5ZTBjNzMxMmJkZjkwMC5qcGc",
   },
+  {
+    id: "seed-elixcell-revita-nano-bubble-wash",
+    name: "ELIXCELL Revita Nano Bubble Wash",
+    what: "Reinigungsschaum · Gesicht · reife & empfindliche Haut",
+    who: "Ich",
+    note: "500 ml Pumpspender, dichter Schaum ohne Aufschäumen · " +
+          "Aminosäure-Tenside, kohlensäurehaltiges Nanobubble-Wasser und " +
+          "drei Enzyme (Papain, Protease, Katalase) lösen oxidierten Talg " +
+          "und Hornschüppchen, leichter Peeling-Effekt · " +
+          "Stammzellen-Kulturextrakt, Exosomen, Fulleren, Olivenkallus, " +
+          "Saccharomyces-Lysat, Kollagen, Plazenta, Hyaluron, " +
+          "Vitamin-C-Derivat, Schafgarbe/Salbei/Thymian gegen Glykation · " +
+          "7 × frei (Parabene, Ethanol, Duft, Farbstoffe, Mineralöl, " +
+          "UV-Filter, Petroleum-Tenside) · 3–4 Hübe Gesicht, 5–8 Dekolleté " +
+          "· salonexklusiv, UVP 5.500 ¥ · Melonpanda $39,59 ≈ 6.420 ¥",
+    img: "https://imgproxy.melonpanda.com/" +
+         "oE_HSVGcPW6tZTq2NcGiZVcmiDHh8y30VGB7FlBbHVY/rs:fit:422:448/" +
+         "ar:0/sm:1/scp:1/cb:1/aHR0cHM6Ly9tZWxvbnBhbmRhLmNvbS91cGxvYWRzL2lt" +
+         "YWdlcy81NWNmZDhjN2E2NjM3YjMwOWMzYmQ4ZjllNDgxOGNhZS53ZWJw",
+  },
 ];
 
 const els = {
