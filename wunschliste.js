@@ -558,6 +558,22 @@ const SEED = [
          "ar:0/sm:1/scp:1/cb:1/aHR0cHM6Ly9tZWxvbnBhbmRhLmNvbS91cGxvYWRzL2lt" +
          "YWdlcy81NWNmZDhjN2E2NjM3YjMwOWMzYmQ4ZjllNDgxOGNhZS53ZWJw",
   },
+  {
+    id: "seed-tansan-magic-carbon-clay-soda-spa-foam",
+    name: "Carbon Clay Soda Spa Foam (CSf)",
+    what: "Carboxy-Maske · Gesicht & Kopfhaut · Poren",
+    who: "Ich",
+    note: "150 g Sprühdose von Tansan Magic (Artclimb) · Tonmaske, die als " +
+          "Schaum aufträgt · 8.000 ppm CO₂ plus Binchotan-Kohle lösen " +
+          "Talg und Hornschüppchen, gleichzeitig Feuchtigkeit und " +
+          "Straffung · Thermalwasser aus Senzaka (Gifu) · ohne Sulfate, " +
+          "Silikone, Mineralöl · Dose schütteln, aufschäumen, 1–3 Minuten " +
+          "einwirken, abspülen; geht auch auf Haar und Kopfhaut · " +
+          "Japan 3.960 ¥ (Rakuten) · benri.ru 1.988 ₽ statt 2.424 ₽ " +
+          "≈ 3.575 ¥, also billiger als in Japan",
+    img: "https://benri.ru/storage/uploads/" +
+         "019e91cf-b2b1-7069-baf4-b3241a06203b.webp",
+  },
 ];
 
 const els = {
