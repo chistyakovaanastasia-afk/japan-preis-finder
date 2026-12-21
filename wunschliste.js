@@ -574,6 +574,33 @@ const SEED = [
     img: "https://benri.ru/storage/uploads/" +
          "019e91cf-b2b1-7069-baf4-b3241a06203b.webp",
   },
+  {
+    id: "seed-luribio-head-spa-bubble-foam",
+    name: "LURIBIO HEAD Spa Bubble Foam",
+    what: "Kopfhautschaum · Haare · Leave-in, kein Ausspülen",
+    who: "Ich",
+    note: "120 g · Kohlensäureschaum mit 8.000 ppm CO₂ und 21 Pflege" +
+          "komponenten · reinigt die Kopfhaut, fördert die Durchblutung, " +
+          "beugt Haarausfall vor, neutralisiert Gerüche, gibt Ansatzvolumen, " +
+          "kühlender Effekt · Swertia japonica, Brunnenkresse, Ginseng, " +
+          "Panthenol, hydrolysiertes Keratin · wird nicht ausgespült · " +
+          "benri.ru 1.518 ₽ ≈ 2.730 ¥ · kein japanischer Listenpreis " +
+          "auffindbar (Salonmarke)",
+    img: "https://benri.ru/storage/uploads/" +
+         "019e91cd-4b12-71f9-ad97-b538cfc4002a.webp",
+  },
+  {
+    id: "seed-dr-medion-head-spa-hair-growth-serum",
+    name: "Dr. MEDION Head Spa Hair Growth Serum",
+    what: "Kopfhautserum · Haare · Wachstum & Haarausfall",
+    who: "Ich",
+    note: "100 g Kohlensäureserum mit 20.000 ppm CO₂ und 3 % Redensyl® " +
+          "· unterstützt das Haarwachstum und beugt Ausfall vor · " +
+          "Neuheit, in Japan seit 26.09.2026 · Japan 9.900 ¥ inkl. Steuer " +
+          "· benri.ru 6.059 ₽ ≈ 10.890 ¥, also rund 10 % Aufschlag",
+    img: "https://benribeauty.com/storage/uploads/" +
+         "01a0e6d6-e271-730e-ba9b-0f579eaa7e6e.webp",
+  },
 ];
 
 const els = {
