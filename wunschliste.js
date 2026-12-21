@@ -634,6 +634,23 @@ const SEED = [
     img: "https://benri.ru/storage/uploads/" +
          "019e91da-6892-773e-8374-0fd977cf44f3.webp",
   },
+  {
+    id: "seed-drbb-df-scalp-essence-ex",
+    name: "DRBB DF Scalp Essence Ex",
+    what: "Kopfhaut-Ampullen · Haare · Wachstum (Exosomen)",
+    who: "Ich",
+    note: "10 Einzelampullen à 5 ml, 1 × pro Woche = 10 Wochen · " +
+          "über 10 % Exosomen aus zwei Quellen (humane Fettgewebs- und " +
+          "Nabelschnurblut-Stammzellen) · dazu NMN, Fucoxanthin " +
+          "(aktiviert die Papillenzellen), Funori-Algenextrakt, Amla, " +
+          "Eclipta, Nachtjasmin, Wedelia, Flaschenkürbis, Centella " +
+          "(CICA) · nach dem Waschen auf die handtuchtrockene Kopfhaut, " +
+          "Ampulle komplett aufbrauchen · Salonprodukt " +
+          "(„for Professional“), kein öffentlicher Japan-Preis · " +
+          "benri.ru 10.098 ₽ ≈ 18.150 ¥, rund 1.815 ¥ pro Anwendung",
+    img: "https://benri.ru/storage/uploads/" +
+         "019e91cd-a5b8-72c0-a386-47b922c676de.webp",
+  },
 ];
 
 const els = {
