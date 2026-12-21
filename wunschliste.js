@@ -667,6 +667,22 @@ const SEED = [
     img: "https://benri.ru/storage/uploads/" +
          "019e91d7-084d-74a8-be2b-44ab6d684ebd.webp",
   },
+  {
+    id: "seed-refa-spa-foam-shampoo",
+    name: "ReFa SPA FOAM SHAMPOO",
+    what: "Schaumshampoo · Haare & Kopfhaut · Kohlensäure",
+    who: "Ich",
+    note: "320 g Sprühdose von MTG · Kohlensäureschaum versorgt jede " +
+          "Haarwurzel, soll vorzeitigem Ausfall vorbeugen und das " +
+          "Wachstum unterstützen, gibt Ansatzvolumen und reinigt die " +
+          "Kopfhaut gründlich · Sojapeptide binden Feuchtigkeit, " +
+          "Kamillenextrakt wirkt antiseptisch und reguliert den Talg, " +
+          "Braunalgenextrakt fördert Durchblutung und Regeneration · " +
+          "Salonvertrieb, Japan 3.960 ¥ inkl. Steuer (Start 24.05.2022) " +
+          "· benri.ru 2.754 ₽ ≈ 4.950 ¥, rund 25 % Aufschlag",
+    img: "https://benri.ru/storage/uploads/" +
+         "019e91d6-65f7-73fd-825d-5a0f94d05e10.webp",
+  },
 ];
 
 const els = {
