@@ -651,6 +651,22 @@ const SEED = [
     img: "https://benri.ru/storage/uploads/" +
          "019e91cd-a5b8-72c0-a386-47b922c676de.webp",
   },
+  {
+    id: "seed-decorte-aq-repair-volume-shampoo",
+    name: "DECORTÉ AQ Repair Volume Shampoo",
+    what: "Shampoo · Haare · Volumen für feines Haar",
+    who: "Ich",
+    note: "250 ml von Cosme Decorté (Kosé) · für feines, volumenarmes " +
+          "Haar: reinigt mild, spendet Feuchtigkeit und gibt Dichte und " +
+          "Geschmeidigkeit · Birkensaft belebt die Kopfhautzellen, " +
+          "Maulbeerextrakt kräftigt, Olivenöl macht weich, " +
+          "Phospholipid-Komplex schützt vor Farbverlust · " +
+          "Japan 4.400 ¥ inkl. Steuer · benri.ru 3.948 ₽ ≈ 7.100 ¥, " +
+          "also rund 60 % Aufschlag · auch als 600-ml-Pumpe (6.600 ¥) " +
+          "und 500-ml-Nachfüllung (4.950 ¥) erhältlich",
+    img: "https://benri.ru/storage/uploads/" +
+         "019e91d7-084d-74a8-be2b-44ab6d684ebd.webp",
+  },
 ];
 
 const els = {
