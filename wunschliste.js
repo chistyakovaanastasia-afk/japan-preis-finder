@@ -601,6 +601,23 @@ const SEED = [
     img: "https://benribeauty.com/storage/uploads/" +
          "01a0e6d6-e271-730e-ba9b-0f579eaa7e6e.webp",
   },
+  {
+    id: "seed-revi-nano-bubble-shampoo",
+    name: "REVI NANO BUBBLE SHAMPOO",
+    what: "Shampoo · Haare & Kopfhaut · Feuchtigkeit",
+    who: "Ich",
+    note: "750 ml von Ginza Rosso · Nanobubble-Technik: ultrafeine Bläschen " +
+          "verteilen die Reinigungsstoffe gleichmäßiger und lösen Schmutz " +
+          "und überschüssigen Talg gründlicher, gedacht für coloriertes, " +
+          "dauergewelltes, UV- und trockenluftbelastetes Haar · " +
+          "Tomaten-Exosomen plus Lavendel, Pfefferminze, Rosmarin, " +
+          "Kamille, Freesie, Bergamotte für Glanz und Elastizität · " +
+          "Japan 6.500 ¥ zzgl. Steuer (= 7.150 ¥ inkl.) · benri.ru " +
+          "3.501 ₽ statt 4.376 ₽ ≈ 6.290 ¥, mit Advents-Rabatt billiger " +
+          "als in Japan",
+    img: "https://benri.ru/storage/uploads/" +
+         "01a036a5-9408-753b-aa91-93d4680b3eac.webp",
+  },
 ];
 
 const els = {
