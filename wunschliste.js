@@ -618,6 +618,22 @@ const SEED = [
     img: "https://benri.ru/storage/uploads/" +
          "01a036a5-9408-753b-aa91-93d4680b3eac.webp",
   },
+  {
+    id: "seed-hosokawa-nanoimpact-8",
+    name: "NanoImpact 8 (Hosokawa Micron)",
+    what: "Haarwasser · Kopfhaut · Haarausfall & Dichte",
+    who: "Ich",
+    note: "60 ml · PLGA-Nanokapseln (rund 120 Billionen pro Flasche) geben " +
+          "die Wirkstoffe nach und nach direkt an den Haarwurzeln frei · " +
+          "bei dünner werdendem Haar, nachlassender Dichte, vermehrtem " +
+          "Ausfall, Juckreiz und Schuppen · ohne Farb- und Duftstoffe, " +
+          "leicht kühlend durch Menthol, wird nicht ausgespült, 1–2 × " +
+          "täglich · ACHTUNG: das ist die Herrenversion, es gibt " +
+          "NanoImpact 8 Lady zum gleichen Preis · Japan 8.800 ¥ inkl. " +
+          "Steuer · benri.ru 5.386 ₽ ≈ 9.680 ¥",
+    img: "https://benri.ru/storage/uploads/" +
+         "019e91da-6892-773e-8374-0fd977cf44f3.webp",
+  },
 ];
 
 const els = {
